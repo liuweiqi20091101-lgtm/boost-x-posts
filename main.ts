@@ -29,6 +29,8 @@ for (const post of posts) {
 }
 
 const lines = posts.map((post, i) => `${i + 1}. ${post}`);
+// Score is read by make.fun from X itself (likes + 2*reposts + 2*quotes);
+// this program only proves the handed-in list is well formed.
 const out = `Boost make.fun's newest posts on X\naccount: @${account}\nposts: ${posts.length}\n${lines.join('\n')}\n`;
 process.stdout.write(out);
 
